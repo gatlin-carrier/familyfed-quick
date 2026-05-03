@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "FamilyFed Quick",
+    "slug": "familyfed-quick",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": null,
+    "userInterfaceStyle": "dark",
+    "splash": { "resizeMode": "contain", "backgroundColor": "#06040F" },
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.familyfed.quick" },
+    "android": { "adaptiveIcon": { "backgroundColor": "#06040F" }, "package": "com.familyfed.quick" },
+    "plugins": ["expo-barcode-scanner"],
+    "extra": {}
+  }
+}
